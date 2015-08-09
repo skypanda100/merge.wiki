@@ -51,4 +51,5 @@
 搜索晚整个匹配路径，匹配字串也就完成了
 
 A：GGA_TC_G__A
+
 B：GAATTCAGTTA
