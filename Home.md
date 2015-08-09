@@ -1,3 +1,5 @@
+### **原理**
+
 举例说明：A=GGATCGA，B=GAATTCAGTTA
 
 **第一步：初始化LD矩阵**
@@ -53,3 +55,8 @@
 A：GGA_TC_G__A
 
 B：GAATTCAGTTA
+
+### **成果物**
+![](https://github.com/skypanda100/merge/blob/master/wiki/r0.jpg)
+
+![](https://github.com/skypanda100/merge/blob/master/wiki/r1.jpg)
